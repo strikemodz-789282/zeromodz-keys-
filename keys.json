@@ -1,14 +1,14 @@
 {
-  "version": 1,
-  "updated": "2026-12-29",
-  "keys": [
-    {
-      "id": "cf6aefb4",
-      "hash": "cf6aefb4fdc6afaf019aae12d653b7bef7880ac16fe0577e8d9784f4b91575e9",
-      "active": true,
-      "note": "admin",
-      "created": "2026-12-29",
-      "expires": "2027-01-28"
-    }
-  ]
+"version": 1,
+"updated": "2026-12-29",
+"keys": [
+{
+"id": "cf6aefb4",
+"hash": "cf6aefb4fdc6afaf019aae12d653b7bef7880ac16fe0577e8d9784f4b91575e9",
+"active": true,
+"note": "admin",
+"created": "2026-12-29",
+"expires": "2026-12-29"
+}
+]
 }
