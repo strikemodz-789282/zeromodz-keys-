@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "keys": [
     {
       "id": "cf6aefb4",
@@ -8,7 +8,7 @@
       "active": true,
       "note": "admin",
       "created": "2026-12-29",
-      "expires": "2027-01-28"
+      "expires": "2026-12-31"
     }
   ]
 }
